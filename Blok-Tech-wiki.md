@@ -14,3 +14,4 @@ De focus wordt tijdens deze 10 weken vooral op Javascript gelegd.
 * Terminal
 * Git
 * Github
+* Markdown
