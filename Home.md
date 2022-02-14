@@ -1,0 +1,1 @@
+Voor blok tech gaan we 10 weken lang aan de gang met front-end development, vooral Javascript, back-end development met node.js en git, github en de terminal. Het doel van dit blok is om een feature te maken gebaseerd op een zelfverzonnen matching applicatie. Dit mag heel breed worden genomen.
