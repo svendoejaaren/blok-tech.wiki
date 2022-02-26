@@ -1,4 +1,4 @@
-Job Stories
+## Job Stories
 
 1. Wanneer ik een nummer op gitaar wil leren, wil ik kunnen filteren op soort gitaar, genre en niveau, zodat ik een lijst met suggesties krijg die bij mij past waar ik een nummer uit kan kiezen.
 
@@ -8,7 +8,9 @@ Job Stories
 
 4. Wanneer ik een nummer heb opgezocht om te leren, wil ik kunnen kiezen tussen een tabs versie en een akkoorden versie, zodat ik het nummer kan leren op een manier die ik leuk vind.
 
-Requirements list
+---
+
+## Requirements list
 
 - Lijst met suggesties krijgen
 - Filteren op soort gitaar
