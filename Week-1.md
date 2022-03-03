@@ -51,16 +51,16 @@ Eerst wilde ik mijn feature voor desktop maken, maar nadat ik gekeken had naar v
 
 Dit zijn de wireframes die ik heb gemaakt voor mijn feature:
 
-Het begin scherm:
+Het begin scherm:<br>
 ![Begin scherm van filters kiezen](./images/Feature-filters.png "De soorten filters")
 
-De opties voor een filter:
+De opties voor een filter:<br>
 ![Opties van de filter 'Soort gitaar'](./images/Feature-filters-keuzes.png "Opties voor soort gitaar")
 
 Opties aanvinken:<br>
 ![Opties van verschillende filters aangevinkt](./images/Feature-filters-keuzes-aangevinkt.png "Opties van verschillende filters aangevinkt")
 
-Resultaten scherm:
+Resultaten scherm:<br>
 ![Resultaten na het kiezen van filters en daarop zoeken](./images/Feature-resultaten.png "Resultaten")
 
 Zoals te zien is het ik al kleuren gebruikt in mijn wireframes. Ik heb hiervoor gezocht naar een gitaar kleurenpalet. De kleuren die ik heb gebruikt zijn;
