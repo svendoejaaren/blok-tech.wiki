@@ -61,3 +61,13 @@ Tijdens de les kwam ik er alleen achter dat ik al een tijdje gebruik maak van ee
 ## Build Tools
 
 Verder moet ik kijken naar build tools. Dit zijn tools die gebruikt kunnen worden om bijvoorbeeld code 'om te bouwen'. 1 van deze tools is **Scss** (ook wel sass genoemd), een manier om css code op een andere manier te schrijven. Dit wordt vervolgens weer omgezet in CSS omdat de browser geen Scss kan lezen maar CSS wel. Dit ga ik vanaf nu gebruiken voor mijn project. Dit is een goede manier om scss te leren.
+
+## Back-end
+
+Bij back-end heb ik een begin gemaakt met een verbinding maken tussen de client en de server. Dit moeten we doen door middel van HTTP request methods op een formulier. Een gebruiker moet data kunnen invoeren, uit een database/server kunnen halen en updaten voor dit project. Dit is een beetje nadelig voor mij omdat mijn feature momenteel geen functie heeft om de gebruiker data te kunnen laten invoeren. Hier kan ik wel iets op verzinnen.
+
+Tot slot heb ik een account aangemaakt op MongoDB Atlas. Hierop maak ik een database aan die gebruikt wordt voor dit project. Hier komt dus de connectie met de feature om data in te kunnen voeren en uit te kunnen lezen. Dit gebeurd in samenwerking met de body-parser package, die ik geïnstalleerd heb.
+
+## Front-end
+
+Voor front-end ben ik deze week vooral aan de slag gegaan met het kijken en eventueel toepassen van coding principes, scope, context, hoisting en closures. Ik hoef dit alleen toe te passen als ik dat nog niet gedaan heb, wat voor zover ik nu kan zien wel al heb gedaan.
